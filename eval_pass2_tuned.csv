@@ -1,0 +1,47 @@
+timestamp,model,chunk_size,top_k,score_threshold,question,status,latency_s,rss_after_mb,cited_pages,answer
+2026-12-27T16:11:17,llama3.2:3b,400,4,0.35,What is the full title of the AICTE Model Curriculum document?,ok,12.61,626.0,"11,148,68,125","The full title of the AICTE Model Curriculum document is ""AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS))""."
+2026-12-27T16:14:24,llama3.2:3b,400,4,0.35,How many total credits are typically required to graduate under this UG curriculum?,ok,3.669,468.3,"15,16,15,15",163 [Page 15]
+2026-12-27T16:14:58,llama3.2:3b,400,4,0.35,"What are the core categories of courses listed in the curriculum structure (e.g., Basic Science, Engineering Science, Humanities)?",ok,4.217,469.3,"16,16,106,15","The core categories of courses listed in the curriculum structure are:
+
+1. Basic Science
+2. Engineering Science
+3. Humanities"
+2026-12-27T16:15:30,llama3.2:3b,400,4,0.35,What is the purpose of the Mandatory Induction Program for first-year students?,ok,7.158,468.9,"147,5,20,149","The purpose of the Mandatory Induction Program for first-year students is to make the students feel comfortable in their new environment, open them up, set a healthy daily routine, develop awareness, sensitivity and understanding of various aspects of life. [Page 5]"
+2026-12-27T16:16:00,llama3.2:3b,400,4,0.35,Which programming languages are introduced in the early semesters?,ok,3.531,429.6,"59,57,60,58",NOT_IN_DOCUMENT.
+2026-12-27T16:18:01,llama3.2:3b,400,4,0.35,What are the objectives of the Data Structures / Algorithms course?,ok,10.014,417.2,"80,79,79,103","The objectives of the Data Structures / Algorithms course are:
+
+* To introduce the fundamental concept of data structures and to emphasize the importance of choice of correct data structures in developing and implementing efficient algorithms
+* To introduce simple data structure and algorithms which are the building blocks for more complex data structures used in problem solving
+* To provide hands-on training in writing programs to analyze, model and visualize large datasets
+* In particular, the students will learn programming using Map-reduce, Python, R etc. to solve common data analysis problems using datasets from a variety of domains."
+2026-12-27T16:18:29,llama3.2:3b,400,4,0.35,Does the curriculum include a mandatory internship or industrial training component?,ok,4.154,417.8,"7,5,7,7","Yes, the curriculum includes a mandatory internship or industrial training component. [Page 7 | score=0.58]"
+2026-12-27T16:19:04,llama3.2:3b,400,4,0.35,What are the evaluation criteria or marks distribution for theory vs. laboratory courses?,ok,11.573,418.2,"21,81,63,71","According to the passage on Page 21 [Page 21 | score=0.57], each course (Theory/Practical) is assigned 100 marks, and the mapping of marks to grades is as follows:
+
+- Range of Marks Assigned Grade
+- 91-100 AA/A+
+- 81-90 AB/A
+- 71-80 BB/B+
+- 61-70 BC/B
+- 51-60 CC/C+
+- 46-50 CD/C
+- 40-45 DD/D
+- < 40 FF/F (Fail)
+
+There is no specific distinction between theory and laboratory courses in terms of marks distribution."
+2026-12-27T16:19:23,llama3.2:3b,400,4,0.35,What is the difference between Professional Core Courses (PCC) and Professional Elective Courses (PEC)?,ok,3.688,418.8,"18,27,125,121",NOT_IN_DOCUMENT.
+2026-12-27T16:19:46,llama3.2:3b,400,4,0.35,List any two textbooks or reference books recommended for Machine Learning.,ok,5.847,418.8,"138,140,96,137","Kevin Murphy, Machine Learning: A Probabilistic Perspective, MIT Press, 2012 [Page 96 | score=0.56]
+Jeeva Jose, Introduction to Machine Learning, Khanna Book Publishing [Page 96 | score=0.56]"
+2026-12-27T16:20:37,llama3.2:3b,400,4,0.35,How do the prerequisites for Deep Learning build upon earlier semesters' Mathematics and Machine Learning courses?,ok,3.56,419.4,"138,95,140,132",NOT_IN_DOCUMENT.
+2026-12-27T16:22:05,llama3.2:3b,400,4,0.35,Compare the credit weightage assigned to Open Electives versus Professional Electives across the entire 4-year program.,ok,2.6,419.9,"19,121,121,117",NOT_IN_DOCUMENT.
+2026-12-27T16:22:27,llama3.2:3b,400,4,0.35,"Which specific semesters introduce Artificial Intelligence, Data Science, and Big Data Analytics, and what is the progression of topics between them?",ok,3.575,420.3,"127,95,104,103",NOT_IN_DOCUMENT.
+2026-12-27T16:25:12,llama3.2:3b,400,4,0.35,Summarize the laboratory experiments or practical exercises prescribed for the Natural Language Processing (or Computer Vision) course.,ok,3.599,412.1,"71,129,140,130",NOT_IN_DOCUMENT.
+2026-12-27T16:25:33,llama3.2:3b,400,4,0.35,How are project work (Minor Project / Major Project) and seminar credits distributed between Semester 7 and Semester 8?,ok,3.651,412.3,"19,15,19,15",NOT_IN_DOCUMENT.
+2026-12-27T16:25:46,llama3.2:3b,400,4,0.35,"What specific mathematical topics (e.g., Linear Algebra, Probability, Optimization) are emphasized for AI & Data Science?",ok,3.241,412.8,"127,138,99,92",NOT_IN_DOCUMENT.
+2026-12-27T16:26:07,llama3.2:3b,400,4,0.35,What are the Course Outcomes (COs) defined for the Database Management Systems (DBMS) course?,ok,3.513,413.0,"129,95,81,7",NOT_IN_DOCUMENT.
+2026-12-27T16:26:22,llama3.2:3b,400,4,0.35,"How does the curriculum address AI Ethics, Responsible AI, or Cyber Security?",ok,3.287,413.1,"148,141,142,127",NOT_IN_DOCUMENT.
+2026-12-27T16:26:39,llama3.2:3b,400,4,0.35,"If a student wants to specialize in Computer Vision or Reinforcement Learning, which elective courses are available in this document?",ok,3.295,413.5,"121,125,19,121",NOT_IN_DOCUMENT.
+2026-12-27T16:26:55,llama3.2:3b,400,4,0.35,"Summarize the guidelines for Massive Open Online Courses (MOOCs) / NPTEL credit transfers, if mentioned in the document.",ok,3.271,414.2,"91,7,91,121",NOT_IN_DOCUMENT.
+2026-12-27T16:27:15,llama3.2:3b,400,4,0.35,What is the annual tuition fee for the B.Tech AI & Data Science program at IIT Bombay?,ok,3.574,414.3,"7,21,3,62",NOT_IN_DOCUMENT
+2026-12-27T16:27:32,llama3.2:3b,400,4,0.35,What is the current stock price of Nvidia?,abstained,0.031,414.3,,NOT_IN_DOCUMENT (no passage met the similarity threshold).
+2026-12-27T16:27:55,llama3.2:3b,400,4,0.35,Who is the Head of the Computer Science Department at Savitribai Phule Pune University?,ok,3.545,412.3,"7,149,34,7",NOT_IN_DOCUMENT.
+2026-12-27T16:28:25,llama3.2:3b,400,4,0.35,Which specific laptop brand and RAM size does Reducate.ai require interns to purchase?,ok,3.114,412.9,"5,7",NOT_IN_DOCUMENT
